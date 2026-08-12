@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "180939026909",
+    "project_id": "tractor-techno-and-digital-llp",
+    "storage_bucket": "tractor-techno-and-digital-llp.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180939026909:android:b24197b9001f1d859c8634",
+        "android_client_info": {
+          "package_name": "com.tractorwalla"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApu1jFtYBhHj0b3YwebR6XH_MyruS7aEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:180939026909:android:fae541fba70f00d99c8634",
+        "android_client_info": {
+          "package_name": "com.tractorwallapartner"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyApu1jFtYBhHj0b3YwebR6XH_MyruS7aEg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

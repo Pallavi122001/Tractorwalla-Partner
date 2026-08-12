@@ -1,0 +1,16 @@
+# React Native
+node_modules/
+*.log
+
+# Android
+.gradle/
+build/
+android/.gradle/
+android/app/build/
+android/build/
+
+# iOS
+Pods/
+ios/Pods/
+DerivedData/
+*.xcworkspace/xcuserdata/

@@ -1,0 +1,176 @@
+/**
+* AUTO GENERATED FILE — DO NOT EDIT
+*/
+import React from 'react';
+import { SvgProps } from 'react-native-svg';
+
+import ArrowLeft from './ArrowLeft.svg';
+import Bike from './Bike.svg';
+import Checked from './Checked.svg';
+import Location from './Location.svg';
+import NoNotification from './NoNotification.svg';
+import Phone from './Phone.svg';
+import Sucess from './Sucess.svg';
+import About from './about.svg';
+import Aboutinfo from './aboutinfo.svg';
+import Addlocation from './addlocation.svg';
+import AllServices from './allServices.svg';
+import Approved from './approved.svg';
+import Bagtimer from './bagtimer.svg';
+import Bell from './bell.svg';
+import Bill from './bill.svg';
+import Booking from './booking.svg';
+import Buy from './buy.svg';
+import Call from './call.svg';
+import Camera from './camera.svg';
+import CancelOrderLogo from './cancelOrderLogo.svg';
+import Cart from './cart.svg';
+import Changelanguage from './changelanguage.svg';
+import Check from './check.svg';
+import ChevronArrow from './chevron_arrow.svg';
+import ChevronBackward from './chevron_backward.svg';
+import Clock from './clock.svg';
+import Close from './close.svg';
+import Contactus from './contactus.svg';
+import CurrentLocation from './current-location.svg';
+import Delete from './delete.svg';
+import DistanceArrow from './distanceArrow.svg';
+import Document from './document.svg';
+import Document1 from './document1.svg';
+import Download from './download.svg';
+import Edit from './edit.svg';
+import Emergencybell from './emergencybell.svg';
+import Eye from './eye.svg';
+import Facebook from './facebook.svg';
+import Faq from './faq.svg';
+import Feedback from './feedback.svg';
+import Filter from './filter.svg';
+import Gallery from './gallery.svg';
+import Home from './home.svg';
+import Humbsup from './humbsup.svg';
+import Instagram from './instagram.svg';
+import KeyboardArrowUp from './keyboard_arrow_up.svg';
+import Langauage from './langauage.svg';
+import Lighting from './lighting.svg';
+import LocationEdit from './location_edit.svg';
+import Logout from './logout.svg';
+import Loudspeaker from './loudspeaker.svg';
+import Next from './next.svg';
+import Pending from './pending.svg';
+import Profile from './profile.svg';
+import Rating from './rating.svg';
+import Report from './report.svg';
+import Rupee from './rupee.svg';
+import Search from './search.svg';
+import ServiceIcon from './serviceIcon.svg';
+import Setting from './setting.svg';
+import Share from './share.svg';
+import Star from './star.svg';
+import Team from './team.svg';
+import Threads from './threads.svg';
+import Threedots from './threedots.svg';
+import TimeLine from './time-line.svg';
+import Tractor from './tractor.svg';
+import Tractor2 from './tractor2.svg';
+import Upload from './upload.svg';
+import User from './user.svg';
+import UserStar from './userStar.svg';
+import Wallet from './wallet.svg';
+import Warning from './warning.svg';
+import WarrantyBadge from './warranty-badge.svg';
+import Watch from './watch.svg';
+import Twitter from './twitter.svg';
+import Youtube from './youtube.svg';
+
+export interface ISVGProps extends SvgProps {
+  size?: number;
+}
+
+const resolveSize = (props: ISVGProps) => {
+  const { size, width, height, ...rest } = props;
+  return {
+    width: width ?? size ?? 24,
+    height: height ?? size ?? 24,
+    ...rest,
+  };
+};
+
+export const ArrowLeftIcon = (props: ISVGProps) => <ArrowLeft {...resolveSize(props)} />;
+export const BikeIcon = (props: ISVGProps) => <Bike {...resolveSize(props)} />;
+export const CheckedIcon = (props: ISVGProps) => <Checked {...resolveSize(props)} />;
+export const LocationIcon = (props: ISVGProps) => <Location {...resolveSize(props)} />;
+export const NoNotificationIcon = (props: ISVGProps) => <NoNotification {...resolveSize(props)} />;
+export const PhoneIcon = (props: ISVGProps) => <Phone {...resolveSize(props)} />;
+export const SucessIcon = (props: ISVGProps) => <Sucess {...resolveSize(props)} />;
+export const AboutIcon = (props: ISVGProps) => <About {...resolveSize(props)} />;
+export const AboutinfoIcon = (props: ISVGProps) => <Aboutinfo {...resolveSize(props)} />;
+export const AddlocationIcon = (props: ISVGProps) => <Addlocation {...resolveSize(props)} />;
+export const AllServicesIcon = (props: ISVGProps) => <AllServices {...resolveSize(props)} />;
+export const ApprovedIcon = (props: ISVGProps) => <Approved {...resolveSize(props)} />;
+export const BagtimerIcon = (props: ISVGProps) => <Bagtimer {...resolveSize(props)} />;
+export const BellIcon = (props: ISVGProps) => <Bell {...resolveSize(props)} />;
+export const BillIcon = (props: ISVGProps) => <Bill {...resolveSize(props)} />;
+export const BookingIcon = (props: ISVGProps) => <Booking {...resolveSize(props)} />;
+export const BuyIcon = (props: ISVGProps) => <Buy {...resolveSize(props)} />;
+export const CallIcon = (props: ISVGProps) => <Call {...resolveSize(props)} />;
+export const CameraIcon = (props: ISVGProps) => <Camera {...resolveSize(props)} />;
+export const CancelOrderLogoIcon = (props: ISVGProps) => <CancelOrderLogo {...resolveSize(props)} />;
+export const CartIcon = (props: ISVGProps) => <Cart {...resolveSize(props)} />;
+export const ChangelanguageIcon = (props: ISVGProps) => <Changelanguage {...resolveSize(props)} />;
+export const CheckIcon = (props: ISVGProps) => <Check {...resolveSize(props)} />;
+export const ChevronArrowIcon = (props: ISVGProps) => <ChevronArrow {...resolveSize(props)} />;
+export const ChevronBackwardIcon = (props: ISVGProps) => <ChevronBackward {...resolveSize(props)} />;
+export const ClockIcon = (props: ISVGProps) => <Clock {...resolveSize(props)} />;
+export const CloseIcon = (props: ISVGProps) => <Close {...resolveSize(props)} />;
+export const ContactusIcon = (props: ISVGProps) => <Contactus {...resolveSize(props)} />;
+export const CurrentLocationIcon = (props: ISVGProps) => <CurrentLocation {...resolveSize(props)} />;
+export const DeleteIcon = (props: ISVGProps) => <Delete {...resolveSize(props)} />;
+export const DistanceArrowIcon = (props: ISVGProps) => <DistanceArrow {...resolveSize(props)} />;
+export const DocumentIcon = (props: ISVGProps) => <Document {...resolveSize(props)} />;
+export const Document1Icon = (props: ISVGProps) => <Document1 {...resolveSize(props)} />;
+export const DownloadIcon = (props: ISVGProps) => <Download {...resolveSize(props)} />;
+export const EditIcon = (props: ISVGProps) => <Edit {...resolveSize(props)} />;
+export const EmergencybellIcon = (props: ISVGProps) => <Emergencybell {...resolveSize(props)} />;
+export const EyeIcon = (props: ISVGProps) => <Eye {...resolveSize(props)} />;
+export const FacebookIcon = (props: ISVGProps) => <Facebook {...resolveSize(props)} />;
+export const FaqIcon = (props: ISVGProps) => <Faq {...resolveSize(props)} />;
+export const FeedbackIcon = (props: ISVGProps) => <Feedback {...resolveSize(props)} />;
+export const FilterIcon = (props: ISVGProps) => <Filter {...resolveSize(props)} />;
+export const GalleryIcon = (props: ISVGProps) => <Gallery {...resolveSize(props)} />;
+export const HomeIcon = (props: ISVGProps) => <Home {...resolveSize(props)} />;
+export const HumbsupIcon = (props: ISVGProps) => <Humbsup {...resolveSize(props)} />;
+export const InstagramIcon = (props: ISVGProps) => <Instagram {...resolveSize(props)} />;
+export const KeyboardArrowUpIcon = (props: ISVGProps) => <KeyboardArrowUp {...resolveSize(props)} />;
+export const LangauageIcon = (props: ISVGProps) => <Langauage {...resolveSize(props)} />;
+export const LightingIcon = (props: ISVGProps) => <Lighting {...resolveSize(props)} />;
+export const LocationEditIcon = (props: ISVGProps) => <LocationEdit {...resolveSize(props)} />;
+export const LogoutIcon = (props: ISVGProps) => <Logout {...resolveSize(props)} />;
+export const LoudspeakerIcon = (props: ISVGProps) => <Loudspeaker {...resolveSize(props)} />;
+export const NextIcon = (props: ISVGProps) => <Next {...resolveSize(props)} />;
+export const PendingIcon = (props: ISVGProps) => <Pending {...resolveSize(props)} />;
+export const ProfileIcon = (props: ISVGProps) => <Profile {...resolveSize(props)} />;
+export const RatingIcon = (props: ISVGProps) => <Rating {...resolveSize(props)} />;
+export const ReportIcon = (props: ISVGProps) => <Report {...resolveSize(props)} />;
+export const RupeeIcon = (props: ISVGProps) => <Rupee {...resolveSize(props)} />;
+export const SearchIcon = (props: ISVGProps) => <Search {...resolveSize(props)} />;
+export const ServiceIconIcon = (props: ISVGProps) => <ServiceIcon {...resolveSize(props)} />;
+export const SettingIcon = (props: ISVGProps) => <Setting {...resolveSize(props)} />;
+export const ShareIcon = (props: ISVGProps) => <Share {...resolveSize(props)} />;
+export const StarIcon = (props: ISVGProps) => <Star {...resolveSize(props)} />;
+export const TeamIcon = (props: ISVGProps) => <Team {...resolveSize(props)} />;
+export const ThreadsIcon = (props: ISVGProps) => <Threads {...resolveSize(props)} />;
+export const ThreedotsIcon = (props: ISVGProps) => <Threedots {...resolveSize(props)} />;
+export const TimeLineIcon = (props: ISVGProps) => <TimeLine {...resolveSize(props)} />;
+export const TractorIcon = (props: ISVGProps) => <Tractor {...resolveSize(props)} />;
+export const Tractor2Icon = (props: ISVGProps) => <Tractor2 {...resolveSize(props)} />;
+export const UploadIcon = (props: ISVGProps) => <Upload {...resolveSize(props)} />;
+export const UserIcon = (props: ISVGProps) => <User {...resolveSize(props)} />;
+export const UserStarIcon = (props: ISVGProps) => <UserStar {...resolveSize(props)} />;
+export const WalletIcon = (props: ISVGProps) => <Wallet {...resolveSize(props)} />;
+export const WarningIcon = (props: ISVGProps) => <Warning {...resolveSize(props)} />;
+export const WarrantyBadgeIcon = (props: ISVGProps) => <WarrantyBadge {...resolveSize(props)} />;
+export const WatchIcon = (props: ISVGProps) => <Watch {...resolveSize(props)} />;
+export const TwitterIcon = (props: ISVGProps) => <Twitter {...resolveSize(props)} />;
+export const YoutubeIcon = (props: ISVGProps) => <Youtube {...resolveSize(props)} />;
+
+

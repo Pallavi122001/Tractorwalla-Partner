@@ -1,0 +1,890 @@
+{
+  "common": {
+    "backToWallet": "Back to Wallet",
+    "hideDetails": "Hide Details",
+    "loadingMore": "Loading more...",
+    "saveContinue": "Save & Continue",
+    "viewAll": "View All",
+    "viewDetails": "View Details",
+    "confirm": "Confirm",
+    "cancel": "Cancel",
+    "accept": "Accept",
+    "claim": "Claim",
+    "claiming": "Claiming...",
+    "reject": "Reject",
+    "back": "Back",
+    "continue": "CONTINUE",
+    "submit": "SUBMIT",
+    "getOtp": "GET OTP",
+    "apply": "Apply Language",
+    "edit": "Edit",
+    "remove": "Remove",
+    "download": "Download",
+    "added": "Added",
+    "default": "Default",
+    "delete": "Delete",
+    "view": "View",
+    "included": "Included",
+    "discount": "Discount",
+    "supportEmail": "support@tractorwalla.com",
+    "filters": {
+      "last30Days": "Last 30 days",
+      "title": "Filters",
+      "dateRange": "Date Range",
+      "last7Days": "Last 7 Days",
+      "thisMonth": "This Month",
+      "lastMonth": "Last Month"
+    },
+    "underDevelopment": "Under Development",
+    "submitting": "Submitting...",
+    "verifying": "Verifying...",
+    "saving": "Saving...",
+    "updating": "Updating...",
+    "deleting": "Deleting...",
+    "checking": "Checking...",
+    "accepting": "Accepting...",
+    "rejecting": "Rejecting...",
+    "starting": "Starting...",
+    "pleaseWait": "Please wait...",
+    "sendingOtp": "Sending OTP...",
+    "confirming": "Confirming...",
+    "completing": "Completing...",
+    "adding": "Adding...",
+    "navigating": "Starting Navigation...",
+    "fetching": "Fetching...",
+    "processing": "Processing...",
+    "itemsSelected": "Items Selected",
+    "kmAway": "Km Away",
+    "loading": "Loading details...",
+    "logout": "Logout",
+    "modelNa": "Model N/A",
+    "ok": "OK",
+    "success": "Success",
+    "totalAmount": "Total amount",
+    "unknown": "Unknown",
+    "unknownCustomer": "Unknown Customer",
+    "add": "Add",
+    "addressNotProvided": "Address not provided",
+    "askMeLater": "Ask Me Later",
+    "basicService": "Basic Service",
+    "call": "Call",
+    "complete": "Complete",
+    "customer": "Customer",
+    "error": "Error"
+  },
+  "auth": {
+    "login": {
+      "title": "Welcome to TractorWalla",
+      "subtitle": "Tractor Service Made Easy",
+      "mobileLabel": "Mobile Number",
+      "mobilePlaceholder": "Enter mobile number",
+      "agreementText": "By signing up, you agree to the",
+      "terms": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "serviceEngineer": "Service Engineer",
+      "serviceEngineerInstruction": "Enter your mobile number to continue as a Service Engineer.",
+      "supplier": "Supplier",
+      "supplierInstruction": "Enter your mobile number to continue as a Supplier partner.",
+      "otpSent": "OTP Sent Successfully",
+      "supplierUnderDevelopment": "Supplier partner screens are currently under development. Please check back later!"
+    },
+    "otp": {
+      "title": "Verify Your Mobile Number",
+      "subtitle": "Enter the 6-digit OTP sent to Your Mobile Number",
+      "resendText": "Resend OTP in",
+      "resendBtn": "Resend OTP",
+      "sliders": {
+        "mechanic": [
+          "Service Engineer Get Notification",
+          "Get parts from Supplier",
+          "Do Service Get Money"
+        ],
+        "supplier": [
+          "Supplier Get Notification",
+          "Handover Parts",
+          "Sell and Earn"
+        ]
+      },
+      "success": "OTP Verified Successfully"
+    },
+    "onboarding": {
+      "mechanic": {
+        "step1": {
+          "title": "Complete Your Profile",
+          "subtitle": "Tell us a little about your Service and experience.",
+          "fullName": "Full Name",
+          "email": "Enter Email",
+          "permanentAddress": "Permanent Address",
+          "experience": "Years of Experience",
+          "qualification": "Latest Qualification (Optional)",
+          "specialization": "Specialization",
+          "brands": "Tractor Brands You Work With",
+          "placeholders": {
+            "fullName": "Enter your full name",
+            "email": "Enter your email",
+            "address": "Enter permanent address",
+            "experience": "Enter experience",
+            "qualification": "Enter qualification",
+            "specialization": "Enter Specialization",
+            "brands": "Tractor brand you work"
+          }
+        },
+        "step2": {
+          "title": "Verify Your Documents",
+          "subtitle": "Upload your identity and documents for verification.",
+          "aadhar": "Aadhar Card",
+          "drivingLicense": "Driving License",
+          "experienceCert": "Experience Certificate",
+          "qualificationCert": "Qualification Certificate"
+        },
+        "step3": {
+          "title": "Set Your Current Service Location",
+          "subtitle": "Enable your current location so you can receive nearby customer service requests within your active service radius."
+        }
+      },
+      "supplier": {
+        "step1": {
+          "title": "Complete Your Profile",
+          "subtitle": "Tell us about you and your shop",
+          "fullName": "Full Name",
+          "email": "Enter Email",
+          "shopName": "Shop Name",
+          "permanentAddress": "Permanent Address",
+          "idProof": "ID Proof",
+          "shopLicense": "Shop License",
+          "electricityBill": "Electricity Bill (optional)",
+          "gstToggle": "Do you have an active GST Number?",
+          "gstNumber": "GST Number",
+          "placeholders": {
+            "email": "Enter your email",
+            "gstNumber": "Enter GST Number",
+            "electricityBill": "Upload front side",
+            "idProof": "Upload front side",
+            "shopLicense": "Accepted formats: PDF, JPG, PNG (Max 5MB)"
+          }
+        },
+        "step2": {
+          "title": "Select Your Dealership Brand",
+          "subtitle": "Choose the tractor brands and spare parts your shop deals in",
+          "othersModalTitle": "Add Dealership Brand",
+          "othersModalSubtitle": "Add the tractor brands and spare parts your shop deals in",
+          "customBrands": "Custom Brands Added:"
+        },
+        "step3": {
+          "title": "Set Your Shop Location",
+          "subtitle": "This helps service engineers find you nearby"
+        }
+      }
+    },
+    "approval": {
+      "checkFailed": "Failed to check verification status",
+      "checkStatus": "CHECK STATUS",
+      "infoName": "Name",
+      "infoPhone": "Mobile Number",
+      "infoRole": "Role",
+      "pendingDesc": "Our team is still verifying your documents. Please wait.",
+      "pendingTitle": "Still Under Review",
+      "reasonLabel": "REJECTION REASON:",
+      "rejectedDesc": "Your profile details or documents were rejected. Please review the reason below and update your profile.",
+      "rejectedTitle": "Verification Rejected",
+      "reviewDesc": "Thank you for submitting your details. Our administrative team is currently reviewing your profile and uploaded documents. This process usually takes 24 to 48 hours.",
+      "reviewTitle": "Profile Under Review",
+      "successDesc": "Your profile is approved. Welcome to TractorWalla!",
+      "successTitle": "Account Approved!",
+      "updateDocuments": "UPDATE DOCUMENTS"
+    },
+    "permissions": {
+      "cameraTitle": "Camera Permission",
+      "cameraMessage": "TractorWalla needs access to your camera to upload documents."
+    },
+    "role": {
+      "mechanic": "Service Engineer",
+      "supplier": "Supplier"
+    }
+  },
+  "main": {
+    "wallet": {
+      "addNewUpi": "Add New UPI ID",
+      "loadingStatement": "Loading statement...",
+      "loadingWallet": "Loading wallet...",
+      "noMethods": "No Methods Added",
+      "noMethodsDesc": "Please add a payment method below to withdraw money.",
+      "noTransactionsDesc": "Your recent transactions will appear here.",
+      "successMsg": "Success",
+      "totalJobs": "Total Jobs",
+      "withdrawTitle": "Withdraw Money",
+      "withdrawalTitle": "Withdrawal",
+      "success": {
+        "payoutId": "Request ID",
+        "header": "View Statement",
+        "title": "Withdrawal Request Sent Successfully!",
+        "description": "Your Withdrawal request is under review. The amount will be credited to your bank account once approved.",
+        "amount": "Withdrawal Amount",
+        "txId": "Transaction ID",
+        "dateTime": "Date & Time",
+        "to": "To"
+      },
+      "title": "Wallet",
+      "availableBalance": "Available Balance",
+      "lastUpdated": "Last updated today",
+      "withdraw": "Withdraw",
+      "viewStatement": "View Statement",
+      "totalEarnings": "Total Earnings",
+      "totalOrders": "Total Orders",
+      "penaltyAmount": "Penalty Amount",
+      "deduction": "Deduction",
+      "netEarnings": "Net Earnings",
+      "withdrawal": "Withdrawal",
+      "viewPayoutStatus": "View Payout Status",
+      "viewTransaction": "View Transaction",
+      "allTransactions": "All Transaction",
+      "transactions": "Transactions",
+      "transactionHistory": "Transaction History",
+      "noTransactions": "No transaction history available",
+      "partPrice": "Part Price",
+      "partsSupplied": "Parts Supplied",
+      "serviceEarnings": "Service Earnings",
+      "deliveryCharges": "Delivery charges",
+      "minWithdrawal": "Minimum withdrawal",
+      "enterAmount": "Enter Amount",
+      "transferTo": "Transfer To",
+      "addNewBank": "Add New Bank Account",
+      "requestWithdrawal": "Request Withdrawal",
+      "payoutStatus": {
+        "title": "Payout Status",
+        "loading": "Loading payouts...",
+        "noRequests": "No Payout Requests",
+        "noRequestsDesc": "No payout requests match the selected status."
+      },
+      "methods": {
+        "title": "Withdrawal",
+        "secureNote": "We need your bank details for secure wallet transactions",
+        "confirm": "I confirm that the above details are correct"
+      },
+      "statement": {
+        "title": "View Statement"
+      }
+    },
+    "home": {
+      "title": "TractorWalla Home",
+      "welcome": "Welcome",
+      "home": "Home",
+      "profile": "Profile",
+      "language": "Language",
+      "deliverTo": "Deliver to",
+      "searchPlaceholder": "Search Services",
+      "seeMore": "See More",
+      "inventory": "Inventory",
+      "wallet": "Wallet",
+      "services": {
+        "billSummary": "Bill Summary",
+        "book": "Book",
+        "partialPayment": "Partial Payment"
+      },
+      "hello": "Hello, {{name}}",
+      "goOnline": "Go Online to Receive Requests",
+      "offlineMsg": "You are currently offline",
+      "onlineMsg": "You are currently online",
+      "todayJobsTitle": "Today's Jobs",
+      "todayEarningsTitle": "Today Earnings",
+      "pendingsTitle": "Pendings",
+      "totalAmount": "Total amount",
+      "orderPendingLabel": "Order Pending",
+      "acceptBookingTitle": "Accept Job Request?",
+      "acceptBookingMessage": "Are you sure you want to accept this tractor service request?",
+      "claimBookingTitle": "Claim Job Request?",
+      "claimBookingMessage": "Are you sure you want to claim this tractor service request?",
+      "claimJob": "Claim Job",
+      "acceptJob": "Accept Job",
+      "rejectBookingTitle": "Reject Job Request?",
+      "rejectBookingMessage": "Are you sure you want to reject this tractor service request?",
+      "acceptSupplierRequestTitle": "Accept Request?",
+      "acceptSupplierRequestMessage": "Are you sure you want to accept this booking request?",
+      "rejectSupplierRequestTitle": "Reject Request?",
+      "rejectSupplierRequestMessage": "Are you sure you want to reject this booking request?",
+      "bookingRejected": "Booking request rejected successfully.",
+      "rejectFailed": "Failed to reject booking. Please try again.",
+      "acceptFailed": "Failed to accept booking. Please try again.",
+      "supplierStep1Title": "Receive Parts Orders",
+      "supplierStep1Desc": "Farmers and mechanics order parts directly from your inventory.",
+      "supplierStep2Title": "Prepare & Dispatch",
+      "supplierStep2Desc": "Package the requested parts for delivery or immediate pickup.",
+      "supplierStep3Title": "Grow Your Business",
+      "supplierStep3Desc": "Earn more by supplying to a larger network of TractorWalla partners.",
+      "seStep1Title": "Receive Service Requests",
+      "seStep1Desc": "Get instant notifications for nearby tractor repair and maintenance jobs.",
+      "seStep2Title": "Inspect & Repair",
+      "seStep2Desc": "Visit the site, diagnose the tractor issues, and fix them professionally.",
+      "seStep3Title": "Complete & Earn",
+      "seStep3Desc": "Get paid instantly upon successful completion of the service job.",
+      "howTractorWallaWorks": "How TractorWalla Works?",
+      "allIncomingRequests": "Incoming Orders",
+      "allNearbyRequests": "All Job Requests",
+      "bookingAccepted": "Booking request accepted successfully.",
+      "brandsWeWorkWith": "Brands we work with",
+      "buyParts": {
+        "addToJob": "Add to Job",
+        "addedParts": "Added Required Parts",
+        "cartTitle": "View Cart",
+        "confirmContinue": "Confirm Parts & Continue",
+        "emptyCart": "Cart is Empty",
+        "emptyCartDesc": "Add parts to your cart to continue.",
+        "filters": {
+          "apply": "Apply",
+          "clearAll": "Clear All",
+          "searchPrefix": "Search by",
+          "title": "Filters and Sorting"
+        },
+        "goToInventory": "+ Go To Inventory",
+        "loadingCart": "Loading cart...",
+        "requiredParts": "Required Parts",
+        "searchPlaceholder": "Search for Kits",
+        "title": "Store"
+      },
+      "earnings": "Earnings",
+      "earningsToday": "Earnings Today",
+      "howItWorks": "How It Works",
+      "incomingRequests": "Incoming Requests",
+      "nearbyRequests": "Nearby Job Requests",
+      "noEarningsToday": "No earnings today.",
+      "noIncomingRequests": "No Incoming Requests",
+      "noIncomingRequestsDesc": "Active booking requests will appear here.",
+      "noJobsToday": "No Jobs Today",
+      "noNearbyRequests": "No Nearby Job Requests",
+      "noNearbyRequestsDesc": "Active requests will appear here when farmers request service.",
+      "noOrdersToday": "No orders today.",
+      "onlineDesc": "Turn on to receive nearby tractor service jobs from farmers.",
+      "ordersToday": "Orders Today",
+      "performanceToday": "Your Performance Today",
+      "tractorModel": "Tractor Model",
+      "value": "Value",
+      "yourPerformanceToday": "Your Performance Today"
+    },
+    "profile": {
+      "title": "My Account",
+      "editProfile": "Update Profile",
+      "myBookings": "My Bookings",
+      "manageAddress": "Manage Address",
+      "yourBookings": "Your bookings",
+      "faq": "Frequently asked questions",
+      "more": "More",
+      "language": "Language",
+      "about": "About",
+      "sendFeedback": "Send feedback",
+      "reportIssue": "Report an Issue",
+      "logout": "Log out",
+      "logoutSuccess": "Logged out successfully",
+      "deleteAccount": "Delete Account",
+      "deleteAccountConfirmTitle": "Delete Account",
+      "deleteAccountConfirmMessageEngineer": "All your data, bookings, and vehicle information will be permanently removed.",
+      "deleteAccountConfirmMessageSupplier": "All your data, orders, and inventory information will be permanently removed.",
+      "deleteSuccess": "Account deleted successfully",
+      "deleteError": "Failed to delete account. Please try again.",
+      "jobHistoryHeader": "Job History",
+      "allTransactions": "All Transaction",
+      "netEarnings": "Paid by Customer",
+      "noJobHistory": "No job history available yet.",
+      "last30Days": "Last 30 days",
+      "bookService": "Book Service",
+      "inventoryParts": "Inventory Parts",
+      "deliveryCharges": "Delivery charges",
+      "qty": "Qty",
+      "accountSettings": "Account & Settings",
+      "supportMore": "Support & More",
+      "documents": "Documents",
+      "ratingReview": "Rating & Review",
+      "orderHistory": "Order history",
+      "reportsAnalytics": "Reports & Analytics",
+      "online": "Online",
+      "reviews": "({{count}} reviews)",
+      "ordersCompleted": "({{count}} orders completed)",
+      "location": "",
+      "shopLocation": "",
+      "storePlaceholder": "",
+      "connectWithUs": "Connect With Us",
+      "instagram": "Instagram",
+      "facebook": "Facebook",
+      "youtube": "Youtube",
+      "threads": "Threads",
+      "twitter": "X-Twitter",
+      "updateProfile": {
+        "title": "Profile Details",
+        "header": "Update Profile",
+        "changePhoto": "Change Profile Photo",
+        "areYouSure": "Are you sure?",
+        "deleteDescEngineer": "This action is permanent and will remove all your data, bookings, and vehicle information.",
+        "deleteDescSupplier": "This action is permanent and will remove all your data, orders, and inventory information.",
+        "confirmDelete": "Confirm Delete",
+        "personalDetails": "Personal Details",
+        "contactDetails": "Contact Details",
+        "businessReports": "Business & Reports",
+        "fullName": "Full Name",
+        "storeName": "Store Name",
+        "email": "Email ID",
+        "address": "Permanent Address",
+        "experience": "Years of Experience",
+        "qualification": "Latest Qualification",
+        "specialization": "Specialization",
+        "brands": "Tractor Brands You Work With",
+        "availability": "Availability Status",
+        "available": "Available",
+        "notAvailable": "Not Available",
+        "gstNumber": "GST Number",
+        "phone": "Phone Number",
+        "alternatePhone": "Alternate Number",
+        "optional": "(Optional)",
+        "placeholders": {
+          "name": "Enter full name",
+          "email": "Enter email",
+          "storeName": "Enter store name",
+          "address": "Enter address",
+          "experience": "e.g. 6-10 years",
+          "qualification": "Enter qualification",
+          "specialization": "Enter your Specialization",
+          "brands": "Tractor brand you work",
+          "gstNumber": "Enter your GST number",
+          "phone": "Enter phone number",
+          "alternatePhone": "Enter alternate contact number"
+        },
+        "save": "Save Changes",
+        "cancel": "Cancel",
+        "deleteDesc": "Are you sure you want to delete your account?"
+      },
+      "feedback": {
+        "title": "Send Feedback",
+        "description": "Tell us what you love about the app, or what we could be doing better.",
+        "placeholder": "Enter feedback",
+        "button": "SUBMIT FEEDBACK"
+      },
+      "report": {
+        "title": "Report an Issue",
+        "helpText": "How can we help you*",
+        "selectIssue": "Select Issue",
+        "message": "Message",
+        "placeholder": "Message",
+        "addPhoto": "Add photo",
+        "needHelp": "Need direct help?",
+        "urgentHelp": "For urgent assistance, email us at",
+        "options": {
+          "report_issue": "Report an Issue",
+          "general_inquiry": "General Inquiry for buy / sell Tractor",
+          "report_incident": "Report an Incident",
+          "report_mechanic": "Report Service Engineer"
+        }
+      },
+      "about_info": {
+        "title": "About TractorWalla",
+        "whyChoose": "Why Choose TractorWalla?",
+        "description": "TractorWalla is your one-stop digital solution for all tractor-related needs. We are dedicated to making tractor buying, servicing, and maintenance simple, affordable, and accessible for everyone—especially farmers and tractor owners.\n\nAt TractorWalla, we understand how important tractors are in daily agricultural work. That's why we have built a platform where you can buy tractors, book services, and purchase spare parts—all in one place.",
+        "features": [
+          "Affordable & transparent pricing",
+          "Trusted service providers",
+          "Easy booking & user-friendly app",
+          "Wide range of tractors & spare parts",
+          "Complete tractor solution in one app"
+        ]
+      },
+      "faq_data": [
+        {
+          "question": "How can I book a tractor service?",
+          "answer": "You can easily book a service by selecting your tractor type, choosing the required service and confirming your booking."
+        },
+        {
+          "question": "What types of services are available?",
+          "answer": "We offer basic servicing, advanced repair, emergency breakdown support, and part replacement services."
+        },
+        {
+          "question": "Can I track my service status?",
+          "answer": "Yes, you can track real-time status like:\n• Accepted\n• Service Engineer on the way\n• In progress\n• Completed"
+        },
+        {
+          "question": "Can I cancel my booking?",
+          "answer": "Yes, you can cancel your booking anytime before the service engineer begins the service from your Bookings tab."
+        },
+        {
+          "question": "How can I buy tractor parts?",
+          "answer": "Navigate to the Parts section in the app, browse through the catalog, and add the required parts to your cart."
+        },
+        {
+          "question": "Are the parts genuine?",
+          "answer": "Yes, all parts sold on TractorWalla are 100% genuine and verified by original manufacturers."
+        },
+        {
+          "question": "Can I buy both new and old tractors?",
+          "answer": "Yes, our platform connects buyers with certified sellers for both brand new and pre-owned tractors."
+        },
+        {
+          "question": "Are old tractors verified?",
+          "answer": "All pre-owned tractors go through a multi-point inspection process before they are listed on our app."
+        }
+      ],
+      "faq_service_engineer": [
+        {
+          "question": "How do I start receiving service requests?",
+          "answer": "Simply complete your profile, upload the required documents, set your service location, and switch your status to Online. You will start receiving nearby tractor service requests."
+        },
+        {
+          "question": "What documents are required for registration?",
+          "answer": "You need:\n• Aadhaar Card\n• Driving License\n• Experience Certificate (Optional)\n• Qualification Certificate (Optional)\n• GST Number (If applicable)"
+        },
+        {
+          "question": "How do I accept a job request?",
+          "answer": "When a new service request arrives, review the job details, location, tractor model, and expected earnings. Tap Accept Job to proceed."
+        },
+        {
+          "question": "How do I navigate to the customer's location?",
+          "answer": "Once a job is accepted, tap Start Navigation to get directions to the customer's location."
+        },
+        {
+          "question": "How do I start a service job?",
+          "answer": "After reaching the customer's location, ask the customer for the service OTP and enter it in the app to begin the service."
+        },
+        {
+          "question": "How do I add spare parts during a service?",
+          "answer": "Tap Add Parts, select the required items from the inventory, and submit them for customer approval."
+        },
+        {
+          "question": "How do I mark a service as completed?",
+          "answer": "After completing the repair, collect the completion OTP from the customer and verify it in the app."
+        },
+        {
+          "question": "Do I need to upload proof of completed work?",
+          "answer": "Yes. After job completion, upload repair photos to maintain transparency and build customer trust."
+        },
+        {
+          "question": "When will I receive my payment?",
+          "answer": "Payments are credited to your TractorWalla wallet after successful service completion and verification."
+        },
+        {
+          "question": "How do I withdraw my earnings?",
+          "answer": "Go to Wallet -> Withdraw, enter the amount, select your bank account or UPI ID, and submit the withdrawal request."
+        },
+        {
+          "question": "Can I view my earnings history?",
+          "answer": "Yes. Visit Wallet -> View Statement to see all completed jobs, transactions, and payouts."
+        },
+        {
+          "question": "Will cancellations affect my account?",
+          "answer": "Yes. Frequent cancellations may result in:\n Wallet penalties\n Lower ratings\n Reduced job priority"
+        },
+        {
+          "question": "How do I update my service location?",
+          "answer": "Go to Profile -> Service Location and update your current working area anytime."
+        },
+        {
+          "question": "What happens if a customer cancels the booking?",
+          "answer": "You will receive a cancellation notification. If applicable, compensation or cancellation policies will be applied automatically."
+        }
+      ],
+      "faq_supplier": [
+        {
+          "question": "How do I register as a supplier on TractorWalla?",
+          "answer": "Simply enter your mobile number, verify it with OTP, complete your profile details, upload the required documents, select your dealership brands, and set your shop location."
+        },
+        {
+          "question": "What documents are required for supplier registration?",
+          "answer": "You may need the following documents:\n ID Proof (Aadhaar Card, PAN Card, etc.)\n Shop License\n GST Number (if available)\n Electricity Bill (optional)"
+        },
+        {
+          "question": "How will I receive part requests?",
+          "answer": "When a mechanic requests spare parts, you'll receive a notification with order details, required parts, quantity, delivery location, and estimated order value."
+        },
+        {
+          "question": "How do I accept or reject a parts request?",
+          "answer": "Open the request details, review the requested parts and availability, then tap Accept Request or Reject Request."
+        },
+        {
+          "question": "How do I mark an order as completed?",
+          "answer": "After handing over the parts, collect the OTP shared by the customer and enter it in the app to verify and complete the order."
+        },
+        {
+          "question": "What happens if I don't have a requested part in stock?",
+          "answer": "You can update the part status as Out of Stock in your inventory. Maintaining accurate inventory helps avoid cancellations and improves your supplier rating."
+        },
+        {
+          "question": "How do I manage my inventory?",
+          "answer": "Go to Inventory and:\n Add new spare parts\n Update stock quantities\n Mark items as In Stock or Out of Stock\n Edit or remove existing products"
+        },
+        {
+          "question": "Can I add new spare parts to my inventory?",
+          "answer": "Yes. Tap Add Part, enter the category, brand, model, stock quantity, and availability status, then save the part."
+        },
+        {
+          "question": "When will I receive payment for completed orders?",
+          "answer": "Payments are credited to your TractorWalla wallet after successful order completion and OTP verification."
+        },
+        {
+          "question": "How can I withdraw my earnings?",
+          "answer": "Navigate to:\nWallet → Withdraw\nEnter the withdrawal amount, select your UPI ID or bank account, and submit the withdrawal request."
+        },
+        {
+          "question": "How can I track my earnings?",
+          "answer": "Visit Wallet → View Statement to see completed orders, earnings, delivery charges, and transaction history."
+        },
+        {
+          "question": "How do I check payout status?",
+          "answer": "Go to Wallet → Payout Status to view Pending, Approved, and Credited withdrawals."
+        },
+        {
+          "question": "Will order cancellations affect my account?",
+          "answer": "Yes. Frequent cancellations may result in:\n Wallet penalties\n Lower visibility in supplier listings\n Reduced order opportunities\n Lower supplier performance ratings"
+        },
+        {
+          "question": "What should I do if I face an issue with an order?",
+          "answer": "Use Report an Issue from the Support section and provide details about the problem. You can also contact TractorWalla support for urgent assistance."
+        }
+      ],
+      "penalties": {
+        "header": "Total Penalties",
+        "totalDeduction": "Total Deduction",
+        "jobCancelledByMechanic": "Job cancelled by service engineer",
+        "cancelledAfterAccepting": "Cancelled after accepting the job",
+        "delayedService": "Delayed Service",
+        "reachedLateAtLocation": "Reached late at customer location",
+        "misbehavior": "Misbehavior reported",
+        "policyViolation": "Violation of company behavior policy",
+        "noPenalties": "No Penalties",
+        "noPenaltiesDesc": "You have no penalties for the selected date range."
+      },
+      "documents_data": {
+        "aadhar": {
+          "title": "Aadhar Card",
+          "subtitle": "Upload front side"
+        },
+        "driving_license": {
+          "title": "Driving License",
+          "subtitle": "Required for service verification"
+        },
+        "experience": {
+          "title": "Experience Certificate",
+          "subtitle": "Optional but recommended"
+        },
+        "qualification": {
+          "title": "Qualification Certificate",
+          "subtitle": "Upload any qualification certificate"
+        }
+      },
+      "ratings": {
+        "header": "Ratings & Reviews",
+        "verified": "Verified",
+        "jobsCompleted": "{{count}} Jobs Completed",
+        "mechanicRole": "Tractor Service Engineer",
+        "experience": "{{count}}+ Years Experience",
+        "topRated": "Top Rated",
+        "basedOnReviews": "Based on {{count}} reviews",
+        "howItWorks": "How Ratings Work",
+        "completeJobs": "Complete Jobs On Time",
+        "completeJobsDesc": "Timely completion boosts your profile visibility and earning potential.",
+        "highQuality": "Maintain High Quality",
+        "highQualityDesc": "Consistently good service increases your trust score and chance of more jobs.",
+        "avoidCancellations": "Avoid Cancellations",
+        "avoidCancellationsDesc": "Cancellations negatively affect your rating and reduce payouts.",
+        "respondQuickly": "Respond Quickly",
+        "respondQuicklyDesc": "Quick responses improve your score and unlock higher opportunities."
+      },
+      "noJobHistoryDesc": "The job details could not be found.",
+      "offline": "Offline"
+    },
+    "language": {
+      "title": "Choose Language"
+    },
+    "manageAddress": {
+      "title": "Manage Address",
+      "addNew": "Add New Location +",
+      "emptyText": "No addresses added yet. Add your first address to get started!",
+      "deleteTitle": "Delete",
+      "deleteSubtitle": "If you delete your address, you will permanently lose your address data.",
+      "deleteConfirm": "Delete Address",
+      "yourAddress": "Your Address",
+      "addNewFooter": "Add a new location"
+    },
+    "bookings": {
+      "invoice": {
+        "itemTotal": "Item Total",
+        "taxNotice": "* Taxes applicable at checkout",
+        "totalEstimate": "Total Estimate"
+      }
+    },
+    "about_menu": {
+      "about_tractorwalla": "About TractorWalla",
+      "join_team": "Join the Team",
+      "privacy_policy": "Privacy Policy",
+      "terms_conditions": "Terms & Conditions",
+      "contact_us": "Contact Us"
+    },
+    "privacy_policy": {
+      "sections": [
+        {
+          "title": "Information We Collect",
+          "content": "We collect your profile details, saved addresses, tractor preferences, service history, and contact information to provide smooth booking and support."
+        },
+        {
+          "title": "Location Usage",
+          "content": "Your live location is used only to connect you with nearby service engineers, suppliers, and accurate service availability."
+        },
+        {
+          "title": "Document Safety",
+          "content": "Your OTP, booking history, saved vehicles, and service details are securely stored for faster and safer future bookings."
+        },
+        {
+          "title": "Payment Security",
+          "content": "Your wallet, refunds, and transaction details are encrypted and protected for secure payments."
+        }
+      ]
+    },
+    "terms_conditions": {
+      "points": [
+        "By using TractorWalla, customers agree to provide accurate service details, tractor model information, and location data.",
+        "Booking cancellations after service engineer assignment may affect service priority and availability.",
+        "Payments, refunds, and support requests are managed according to TractorWalla's service policies."
+      ]
+    },
+    "contact_us": {
+      "helpTitle": "Need help with a booking or spare parts issue?",
+      "supportTeamPrompt": "Our support team is here to assist with:",
+      "reasons": [
+        "booking issues",
+        "payment support",
+        "cancellation help",
+        "location problems",
+        "supplier delays"
+      ],
+      "phoneLabel": "Phone Number",
+      "phonePlaceholder": "Enter your phone number",
+      "emailLabel": "Email",
+      "emailPlaceholder": "Enter your email",
+      "descriptionLabel": "Description",
+      "descriptionPlaceholder": "Enter details here..."
+    },
+    "join_team": {
+      "title": "Join the TractorWalla Team",
+      "description": "Grow with TractorWalla as a Service Engineer, Supplier, or Trusted Dealership Partner. Start earning, expand your network, and be part of smarter tractor servicing.",
+      "button": "Join Us"
+    },
+    "location": {
+      "detecting": "Detecting location...",
+      "selected": "Location Selected",
+      "fetching": "Fetching address...",
+      "useCurrent": "Use Current Location",
+      "confirm": "Confirm Location",
+      "mapPreview": "Map Preview",
+      "updated": "Location Updated"
+    },
+    "serviceFlow": {
+      "trackTitle": "Track",
+      "waitingConfirmation": "Waiting for service engineer Confirmation...",
+      "requestSent": "Request Sent",
+      "mechanicReviewing": "Service Engineer Reviewing",
+      "awaitingConfirmation": "Awaiting Confirmation",
+      "cancelBooking": "Cancel Booking",
+      "writeReason": "Write your reason here",
+      "others": "Others",
+      "othersPlaceholder": "eg. Had to postpone due to a work commitment.",
+      "onTheWay": "Service Engineer On the way...",
+      "reached": "Reached...",
+      "viewProgress": "View Service Progress",
+      "thankYou": "Thank You!",
+      "paymentSuccess": "Payment done Successfully",
+      "shareOtp": "Share OTP with Service Engineer for Completion Status",
+      "serviceCompleted": "Service Completed Successfully!",
+      "verifiedMsg": "The otp has been verified and your tractor service has been marked as completed.",
+      "downloadInvoice": "Download Invoice",
+      "goHome": "Go to Home",
+      "paymentOptions": "Payment Options",
+      "payRazorpay": "Pay by Razorpay",
+      "proceed": "Proceed",
+      "noServicesAdded": "No services added yet",
+      "diagnosingMsg": "Rajat is diagnosing your vehicle. Once issues are identified, proposed services will appear here for your approval.",
+      "partsAdded": "Parts Added by Service Engineer",
+      "inventoryParts": "Inventory parts",
+      "viewCart": "View Cart",
+      "addReview": "Add Review",
+      "shareOTP": "Share this OTP with mechanic for completion Status"
+    },
+    "review": {
+      "title": "Leave a review",
+      "addDetailedReview": "Add detailed review",
+      "placeholder": "Start typing here...",
+      "experience": "My experience was",
+      "labels": {
+        "poor": "Poor",
+        "fair": "Fair",
+        "average": "Average",
+        "good": "Good",
+        "excellent": "Excellent"
+      }
+    },
+    "inventory": {
+      "title": "Inventory",
+      "noItems": "No items in inventory.",
+      "searchPlaceholder": "Search for Kits",
+      "engineOil": "Engine Oil",
+      "brakeServiceKits": "Brake Service Kits",
+      "addPart": " + Add Part",
+      "inStock": "In Stock",
+      "outOfStock": "Out of Stock",
+      "units": "units",
+      "deletePart": {
+        "title": "Delete Part?",
+        "message": "Are you sure you want to delete this part from your inventory?",
+        "confirm": "Delete",
+        "cancel": "Cancel"
+      },
+      "addPartForm": {
+        "title": "Add New Spare Part",
+        "category": "Category",
+        "subCategory": "Sub-Category",
+        "brandName": "Brand Name",
+        "modelName": "Model Name",
+        "part": "Part",
+        "stockQuantity": "Stock Quantity",
+        "availability": "Availability",
+        "save": "Save Part",
+        "cancel": "Cancel",
+        "placeholders": {
+          "category": "Select Category",
+          "subCategory": "Select Sub-Category",
+          "brandName": "Select Brand",
+          "modelName": "Select Model",
+          "part": "Select Part",
+          "stockQuantity": "Enter quantity"
+        }
+      },
+      "loading": "Loading...",
+      "noItemsDesc": "No items found matching your search.",
+      "noItemsSubtitle": "Add parts to your inventory to start selling."
+    }
+  },
+  "orderFlow": {
+    "acceptRequest": "Accept Request",
+    "allPartsCheckedWarning": "All Parts Should be mark as checked to accept the Request.*",
+    "deliveryCompleted": "Delivery Completed Successfully!",
+    "deliveryCompletedDesc": "The order has been successfully handed over to the mechanic. Your payment has been credited to your wallet.",
+    "enterOTP": "Enter OTP shared by customer for Completion Status",
+    "goToTracking": "Go to Tracking",
+    "gstAmount": "GST",
+    "loading": "Loading request details...",
+    "markHandedOver": "Mark Handed Over",
+    "notes": "Notes / Instructions",
+    "orderDetail": "Order Detail",
+    "orderHistory": "Order History",
+    "partsRequested": "Parts Requested",
+    "reached": "Reached",
+    "requestDetails": "Request Details",
+    "requestNotFound": "Request details not found.",
+    "requestNotFoundDesc": "The request you are looking for does not exist or has been removed.",
+    "requestedPart": "Requested Part",
+    "trackOrder": "Track Order",
+    "viewEarnings": "View Earnings"
+  },
+  "orderHistory": {
+    "completedOn": "Completed On:",
+    "noOrders": "No orders found.",
+    "noOrdersDesc": "Your completed orders will appear here.",
+    "partsRequestedCount": "Part(s) Requested",
+    "requestedParts": "Requested Parts",
+    "totalEarned": "Total Earned",
+    "tractorModel": "Tractor Model:"
+  }
+}

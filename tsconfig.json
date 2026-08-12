@@ -1,0 +1,151 @@
+{
+  "extends": "@react-native/typescript-config",
+  "compilerOptions": {
+    "types": [
+      "jest"
+    ],
+    "baseUrl": ".",
+    "paths": {
+      "@api/*": [
+        "src/shared/services/api/*"
+      ],
+      "@api": [
+        "src/shared/services/api"
+      ],
+      "@assets/*": [
+        "src/assets/*"
+      ],
+      "@assets": [
+        "src/assets"
+      ],
+      "@components/*": [
+        "src/shared/components/*"
+      ],
+      "@components": [
+        "src/shared/components"
+      ],
+      "@config/*": [
+        "src/config/*"
+      ],
+      "@config": [
+        "src/config"
+      ],
+      "@constants/*": [
+        "src/shared/constants/*"
+      ],
+      "@constants": [
+        "src/shared/constants"
+      ],
+      "@context/*": [
+        "src/shared/context/*"
+      ],
+      "@context": [
+        "src/shared/context"
+      ],
+      "@hooks/*": [
+        "src/shared/hooks/*"
+      ],
+      "@hooks": [
+        "src/shared/hooks"
+      ],
+      "@interface/*": [
+        "src/shared/interface/*"
+      ],
+      "@interface": [
+        "src/shared/interface"
+      ],
+      "@localization/*": [
+        "src/app/localization/*"
+      ],
+      "@localization": [
+        "src/app/localization"
+      ],
+      "@navigation/*": [
+        "src/app/navigation/*"
+      ],
+      "@navigation": [
+        "src/app/navigation"
+      ],
+      "@screens/*": [
+        "src/modules/*"
+      ],
+      "@screens": [
+        "src/modules"
+      ],
+      "@theme/*": [
+        "src/shared/theme/*"
+      ],
+      "@theme": [
+        "src/shared/theme"
+      ],
+      "@appTypes/*": [
+        "src/shared/types/*"
+      ],
+      "@appTypes": [
+        "src/shared/types"
+      ],
+      "@lib/*": [
+        "src/shared/lib/*"
+      ],
+      "@lib": [
+        "src/shared/lib"
+      ],
+      "@notification/*": [
+        "src/shared/notification/*"
+      ],
+      "@notification": [
+        "src/shared/notification"
+      ],
+      "@store/*": [
+        "src/app/store/*"
+      ],
+      "@store": [
+        "src/app/store"
+      ],
+      "@utils/*": [
+        "src/shared/utils/*"
+      ],
+      "@utils": [
+        "src/shared/utils"
+      ],
+      "@images/*": [
+        "src/assets/images/*"
+      ],
+      "@images": [
+        "src/assets/images"
+      ],
+      "@icons/*": [
+        "src/assets/icons/*"
+      ],
+      "@icons": [
+        "src/assets/icons"
+      ],
+      "@svg/*": [
+        "src/assets/svg/*"
+      ],
+      "@svg": [
+        "src/assets/svg"
+      ],
+      "@styles/*": [
+        "src/shared/styles/*"
+      ],
+      "@styles": [
+        "src/shared/styles"
+      ],
+      "@scripts/*": [
+        "src/shared/scripts/*"
+      ],
+      "@scripts": [
+        "src/shared/scripts"
+      ]
+    }
+  },
+  "include": [
+    "**/*.ts",
+    "**/*.tsx"
+  ],
+  "exclude": [
+    "**/node_modules",
+    "**/Pods"
+  ]
+}

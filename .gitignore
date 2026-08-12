@@ -1,16 +1,19 @@
-# React Native
+cat >> .gitignore <<'EOF'
+
+# Dependencies
 node_modules/
-*.log
 
 # Android
 .gradle/
-build/
 android/.gradle/
-android/app/build/
 android/build/
+android/app/build/
 
 # iOS
-Pods/
 ios/Pods/
+Pods/
 DerivedData/
-*.xcworkspace/xcuserdata/
+
+# React Native
+*.log
+EOF
